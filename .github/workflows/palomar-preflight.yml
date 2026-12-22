@@ -9,7 +9,7 @@ jobs:
       repository: artnoage/p358-small-coalitions
       commit: 518c399aca328d07e65b35641ed86d1af0061b13
       pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
-      request_id: p358pre00001
+      request_id: p358pre00002
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"maintainer"}'
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
